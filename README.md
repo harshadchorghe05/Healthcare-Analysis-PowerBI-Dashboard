@@ -3,17 +3,16 @@ An interactive Healthcare Dashboard developed using Microsoft Power BI to analyz
 
 ## 📌 Project Overview
 
-The Healthcare Analysis Dashboard is an interactive Power BI project developed to analyze hospital operations and healthcare performance using 2,000 synthetic patient visit records.
-The dashboard provides insights into patient visits, hospital revenue, admission patterns, patient demographics, waiting times, and readmissions through interactive visualizations and KPI cards.
+The Healthcare Analysis Dashboard is an interactive Power BI project designed to analyze hospital operations using 2,000 synthetic patient visit records. It provides insights into patient visits, hospital revenue, admission patterns, patient demographics, and healthcare performance.
+Power Query is used for data cleaning and transformation, while DAX is used to create KPIs and meaningful analytical insights.
 
 ## 🎯 Project Objectives
 
-- Analyze total hospital visits and unique patients.
+- Analyze patient visits and unique patients.
 - Monitor hospital revenue and billing patterns.
 - Understand patient admission trends.
 - Explore patient demographics by age group and gender.
-- Identify department-wise waiting times.
-- Track patient readmission rates.
+- Analyze hospital performance and operations.
 
 ## 🛠️ Tools & Technologies
 
@@ -24,7 +23,7 @@ The dashboard provides insights into patient visits, hospital revenue, admission
 
 ## 📊 Key Performance Indicators (KPIs)
 
-The dashboard includes 8 KPI cards:
+The dashboard includes 7 KPI cards:
 
 1. Total Visits
 2. Unique Patients
@@ -32,47 +31,52 @@ The dashboard includes 8 KPI cards:
 4. Average Billing
 5. Average Patient Age
 6. Average Waiting Time
-7. Average Length of Stay
-8. Readmission Rate
+7. Last Updated
 
 ## 📈 Dashboard Visualizations
 
-The dashboard contains 6 visualizations:
+The dashboard includes 5 charts:
 
-1. Patient Visits by Department – Clustered Bar Chart
-2. Monthly Patient Visits Trend – Line Chart
-3. Patients by Admission Type – Donut Chart
-4. Revenue by Insurance Type – Clustered Bar Chart
-5. Patient Distribution by Age Group and Gender – Stacked Column Chart
-6. Average Waiting Time by Department – Clustered Bar Chart
+1. Patient Visits by Department
+2. Monthly Patient Visit Trends
+3. Patients by Admission Type
+4. Revenue by Insurance Type
+5. Patient Distribution by Age Group and Gender
 
 ## 🎛️ Interactive Slicers
 
-Five slicers are included to filter dashboard data:
+The dashboard includes 5 interactive slicers:
 
-- Visit Date
-- Department
-- Gender
-- Admission Type
-- Insurance Type
+1. Visit Date
+2. Department
+3. Gender
+4. Admission Type
+5. Insurance Type
+
+These slicers allow users to filter and explore healthcare data interactively.
 
 ## 🧹 Data Cleaning & Transformation
 
-Power Query is used to:
-- Handle missing and blank values.
-- Remove errors and duplicate records.
-- Create a unique Visit_Key index column.
-- Prepare data for analysis and visualization.
+Power Query is used for:
 
-DAX is used to create calculated measures and the Age Group calculated column.
+- Handling missing and blank values.
+- Removing errors and duplicate records.
+- Creating a unique `Visit_Key` index column.
+- Preparing data for analysis and visualization.
 
-## 📁 Project Files
+DAX is used to create calculated measures and columns for meaningful insights.
 
-- `Healthcare_Dashboard.pbix` – Power BI dashboard file
-- `Healthcare_PowerBI_Assignment_Dataset_2000_Rows.csv` – Healthcare dataset
-- `Healthcare_Dashboard.png` – Dashboard preview
-- `README.md` – Project documentation
+## 📂 Project Files & Resources
+
+Explore the project files below:
+
+- 📊 **Power BI Dashboard:** [Download PBIT File](https://github.com/harshadchorghe05/Healthcare-Analysis-PowerBI-Dashboard/blob/main/Healthcare_Dashboard.pbit)
+- 📊 **Power BI Dashboard:** [Download PBIX File](https://github.com/harshadchorghe05/Healthcare-Analysis-PowerBI-Dashboard/blob/main/Healthcare_Dashboard.pbix)
+- 🏥 **Healthcare Dataset:** [Download CSV Dataset](https://github.com/harshadchorghe05/Healthcare-Analysis-PowerBI-Dashboard/blob/main/Healthcare_PowerBI_Assignment_Dataset_2000_Rows.csv)
+- 🖼️ **Dashboard Preview:** [View Dashboard](https://github.com/harshadchorghe05/Healthcare-Analysis-PowerBI-Dashboard/blob/main/Healthcare_Dashboard.png)
 
 ## 💡 Project Outcome
 
 This project demonstrates practical skills in data cleaning, data transformation, DAX calculations, KPI development, and interactive dashboard creation using Microsoft Power BI.
+
+⭐ If you find this project useful, consider giving this repository a star!
